@@ -1,85 +1,83 @@
 //1. Q) What is Javascript?
-//   Javascript is a high-level interpreted programming language that makes web pages interactive and dynamic.
+//      Javascript is a high-level interpreted programming language that makes web pages interactive and dynamic.
 //      🧱 HTML → gives structure
 //      🎨 CSS → gives style
 //      ⚙️ JavaScript → action (like button clicks, animations, etc.)
-//  Scripting language → because it runs inside another program (like a browser) to control it.
+//     Scripting language → because it runs inside another program (like a browser) to control it.
 
-//  Programming language → because it has variables, loops, functions — everything needed to build full apps (like in Node.js).
+//     Programming language → because it has variables, loops, functions — everything needed to build full apps (like in Node.js).
 //      JavaScript started as a scripting language (to control the browser),
 //      but it grew into a programming language (to build full applications).
-
-
 
 //2. Q) What is a variable?
 //      A variable is like a container used to store data (values) in a program.
 //      You can put something in it, use it later, or change it.
   
 //     var
-//   Scope: Function-scoped
-// Can reassign: ✅ Yes
-// Can redeclare: ✅ Yes
+//      Scope: Function-scoped
+//      Can reassign: ✅ Yes
+//      Can redeclare: ✅ Yes
 // Example:
-   var x = 5;
-   x = 10;       
-   var x = 20;   
-   console.log(x); 
+      var x = 5;
+      x = 10;       
+      var x = 20;   
+      console.log(x); 
 
-//    let -Modern (ES6) 
-// Scope: Block-scoped
-// Can reassign: ✅ Yes
-// Can redeclare: ❌ No
+//   let -Modern (ES6) 
+//    Scope: Block-scoped
+//    Can reassign: ✅ Yes
+//    Can redeclare: ❌ No
 // Example:
-    let y = 5;
-    y = 10;       // reassignment allowed
+      let y = 5;
+      y = 10;       // reassignment allowed
       // let y = 20; // ❌ Error: cannot redeclare
-    console.log(y); // 10
+      console.log(y); // 10
   
-//     const
-// Scope: Block-scoped
-// Can reassign: ❌ No
-// Can redeclare: ❌ No
+//    const
+//     Scope: Block-scoped
+//     Can reassign: ❌ No
+//     Can redeclare: ❌ No
 // Example:
-    const a = 5;
-console.log(a); // 5
+      const a = 5;
+      console.log(a); // 5
 
 //3. Q) What is scope?
 //     Scope means where a variable is available or accessible in your code.
-// Types of Scope in JavaScript:
-//   1. Global Scope :Accessible everywhere
+//     Types of Scope in JavaScript:
+//     1. Global Scope :Accessible everywhere
 // Example:
-  var x = 10; // global variable
-function test() {
-    console.log(x); 
-}
-console.log(x); // ✅ can access
+      var x = 10; // global variable
+      function test() {
+      console.log(x); 
+    }
+    console.log(x); // ✅ can access
 
-//   2. Function Scope: Only inside the function
+//     2. Function Scope: Only inside the function
 // Example:
-    function myFunc() {
-    var y = 20;
-    console.log(y);
-}
-// console.log(y); // ❌ Error: y is not defined
+       function myFunc() {
+       var y = 20;
+       console.log(y);
+    }
+//   console.log(y); // ❌ Error: y is not defined
 
-//   3. Block Scope: Only inside {}
+//    3. Block Scope: Only inside {}
 // Example:
-  if(true){
-    let z = 30;
-    const w = 40;
-    console.log(z, w); 
-}
+       if(true){
+       let z = 30;
+       const w = 40;
+       console.log(z, w); 
+    }
 
 //4. Q) JavaScript Data Types - Primitive Data Types, Non-Primitive (Reference) Data Types
 //      1. Primitive Data Types
-//    Primitive = simple data, cannot be changed, stored by value.
-//   Stored directly in memory.
-//   Stored directly in memory
-//   Immutable (value cannot be changed, only replaced)
-//   Compared by value
+//      Primitive = simple data, cannot be changed, stored by value.
+//      Stored directly in memory.
+//      Stored directly in memory
+//      Immutable (value cannot be changed, only replaced)
+//      Compared by value
 //       ( Primitive = simple values (like number, text) )
 
-//  There are 7 primitive types :
+//    There are 7 primitive types :
 //    Number, String, Boolean, Undefined, Null, Symbol, BigInt
 //    let num = 10, str = "Hi", bool = true, undef, empty = null, id = Symbol('id'), big = 123n;
 // Example:
@@ -88,24 +86,36 @@ console.log(x); // ✅ can access
      d = 20;
      console.log(b); // 10
   
- // Non-Primitive (Reference) Data Types : 
+//   Non-Primitive (Reference) Data Types : 
 //   Non-primitive = complex types, modifiable, stored by reference.
-// Stored by reference (memory address)
-// Mutable (can change values inside)
-// Compared by reference, not value
+//   Stored by reference (memory address)
+//   Mutable (can change values inside)
+//   Compared by reference, not value
 
 //  There are 3 main reference types:
 //  1.Object
 //       Collection of key–value pairs.
+   let person = {
+     name: "John",
+     age: 25,
+     country: "India"
+   };
+    console.log(person.name); // John
+    console.log(person.age);  // 25
+
 //  2. Array
 //       Ordered list of values.
+    let fruits = ["Apple", "Banana", "Mango"];
+      console.log(fruits[0]); // Apple
+      console.log(fruits[2]); // Mango
+
 //  3. Function
 //       A block of code. 
-// Example:
-      let obj1 = { name: "John" };
-      let obj2 = obj1;
-      obj1.name = "Doe";
-      console.log(obj2.name); // Doe (same reference)
+    function greet(name) {
+      console.log("Hello " + name);
+    }
+    greet("Thasli");  
+// Output: Hello Thasli
 
 //5. Q) Type Conversion in JavaScript – implicit,explicit
 //  Type conversion means changing data from one type to another
@@ -160,21 +170,56 @@ console.log(x); // ✅ can access
 // JavaScript has several types of operators.     
 //  1. Arithmetic Operators
 //     Used for math calculations
+    let e = 10;
+    let f = 3;
+    console.log(e + f);  // 13 (Addition)
+    console.log(e - f);  // 7  (Subtraction)
+    console.log(e * f);  // 30 (Multiplication)
+    console.log(e / f);  // 3.333... (Division)
+    console.log(e % f);  // 1 (Remainder)
+    console.log(e ** f); // 1000 (Exponent)
+
 //  2. Assignment Operators
 //     Used to assign values.
+    let x = 5;      // =
+    x += 3;         // x = x + 3 → 8
+    x -= 2;         // x = x - 2 → 6
+    x *= 4;         // x = x * 4 → 24
+    x /= 3;         // x = x / 3 → 8
+    x %= 5;         // x = x % 5 → 3
+    x **= 2;        // x = x ** 2 → 9
+
 //  3. Comparison Operators
 //     Used to compare values (returns true/false).
+    console.log(10 == "10");   // true
+    console.log(5 != 3);       // true
+    console.log(5 !== "5");    // true
+    console.log(7 > 3);        // true
+    console.log(7 < 3);        // false
+    console.log(5 >= 5);       // true
+    console.log(4 <= 2);       // false
+
 //  4. Logical Operators
 //     Used to combine conditions
+//  AND (&&) – both conditions must be true
+       console.log(5 > 3 && 10 > 5); // true
+//  OR (||) – at least one condition must be true
+       console.log(5 > 10 || 10 > 5); // true
+//  NOT (!) – reverses the value
+       console.log(!true);  // false
+       console.log(!false); // true
+
 //  5. String Operators
      let name = "Thasli";
      name += " Noushu";
-     console.log(name); 
+     console.log(name);
+
 //  6. Ternary Operator
 //     Shortcut for if-else
     let age1 = 18;
     let result = age1 >= 18 ? "Adult" : "Minor";
     console.log(result); // Adult
+
 //  7. Type Operators
 //         typeof    
      typeof 10;       // "number"
@@ -191,17 +236,16 @@ console.log(x); // ✅ can access
      let userAge2 = age2 ?? 18;
      console.log(userAge2); // 0  (because 0 is NOT null/undefined)
 
-
 //9. Q)  Difference between || and ?? 
-//  || → Use when value must be truthy  
-//   Treats these as falsy:
-//   false, 0, "", null, undefined, NaN 
+//     || → Use when value must be truthy  
+//      Treats these as falsy:
+//      false, 0, "", null, undefined, NaN 
       let score = 0;
       let displayScore = score || 10;
       console.log(displayScore);  // 10  (because 0 is treated as falsy)
 
-//   ?? → Use when value must be not null/undefined
-//   Only treats:
+//     ?? → Use when value must be not null/undefined
+//     Only treats:
 //     null
 //     undefined 
 // Example:
@@ -210,9 +254,9 @@ console.log(x); // ✅ can access
       console.log(userAge);  // 0  (because 0 is valid)
 
 //10. Q) Difference between == and ===
-//     == → Loose equality 
-//     Compares only values
-//     Converts types before comparing
+//       == → Loose equality 
+//       Compares only values
+//       Converts types before comparing
 // Example:
      5 == "5"             // true  (string → number)
      0 == false          // true  (false → 0)
@@ -226,7 +270,7 @@ console.log(x); // ✅ can access
       0 === false     // false  (number ≠ boolean)
       null === undefined // false
 
-// Conditional statements
+//11. Q) Conditional statements
 //     Conditional statements allow your program to make decisions and run different code based on conditions (true/false).
 // Example:
      let marks = 35;
@@ -236,14 +280,14 @@ console.log(x); // ✅ can access
      console.log("Fail");
      }
 
-// JavaScript Loops
-//    Loops allow you to repeat a block of code multiple times without writing it again and again.
+//12. Q) JavaScript Loops
+//     Loops allow you to repeat a block of code multiple times without writing it again and again.
 // — until a certain condition becomes false.
 
 
 // Types of Loops in JavaScript
 
-// Loop Type	        Used For
+// Loop Type	              Used For
 // 1.for loop   - Runs the code a specific number of times.          
   for (let i = 1; i <= 5; i++) {
     console.log(i);
@@ -264,14 +308,14 @@ console.log(x); // ✅ can access
   let fruits = ["Apple", "Banana", "Mango"];
   for (let fruit of fruits) {
     console.log(fruit);
-}
+  }
 // 5. for...in loop	 - Used to loop through object keys.
-let user = {
+  let user = {
   name: "John",
   age: 22,
   country: "India"
-};
+  };
 
-for (let key in user) {
+  for (let key in user) {
   console.log(key + ":", user[key]);
 }
