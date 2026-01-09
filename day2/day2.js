@@ -20,28 +20,29 @@
 // Q 2. Function Expression:
 //     A function expression is when you create a function and assign it to a variable. 
 //Example:
-    const add = function(a, b) {
+    const addExp = function(a, b) {
        return a + b;
     };
-    add(3, 4);
+    console.log(addExp(3, 4));
 
 // Q 3. Arrow Function:
 //     An arrow function is a shorter and modern way to write functions in JavaScript using the => symbol.
 //Example:
-    const add = (a, b) => a + b;
+    const addArrow = (a, b) => a + b;
+    console.log(addArrow(10,20));
 
 // Q 4. Anonymous Function:     
 //    An anonymous function is a function without a name.
 //    It is usually stored in a variable or used as a callback.
 //Example:
-       const greet = function() {
+       const greet6 = function() {
          console.log("Hello");
       };
 
 // Q 5. Named Function Expression:
 //      A Named Function Expression is a function expression where the function has its own name, even though it is stored inside a variable.
 //Example:
-      const greet = function welcome() {
+      const greet5 = function welcome() {
         console.log("Hello!");
      };
 
@@ -50,16 +51,16 @@
       function sayHello() {
         console.log("Hello");
      }
-     function greet(callback) {
+     function greet1(callback) {
         callback();
      }
-       greet(sayHello); // Output: Hello
+       greet1(sayHello); // Output: Hello
 
 // Q 7. First-Class Functions:
 //      JavaScript has first-class functions, meaning functions are treated like values.
 //      You can store them in variables, pass them as arguments, return them from other functions, etc.
 //Example:
-      const greet = function() {
+      const greet2 = function() {
        console.log("Hello");
       };
 
@@ -78,13 +79,13 @@
          return {
             name: name,
             age: age,
-            greet() {
+            greet3() {
               console.log("Hello " + name);
           }
       };
    }
     const user1 = createUser("Thasli", 21);
-    user1.greet(); // Hello Thasli
+    user1.greet3(); // Hello Thasli
 
 // Q 10. Generator Function:
 //        A Generator Function is a special type of function that can pause and resume its execution.
